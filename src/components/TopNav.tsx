@@ -49,7 +49,7 @@ export function TopNav() {
                 <a href="/about">About</a>
               </li>
               <li>
-                <a href="https://docs.iqkv.site/">User Documentation</a>
+                <a href="https://docs.demo.iqkv.com/">User Documentation</a>
               </li>
             </ul>
           </div>
@@ -85,7 +85,7 @@ export function TopNav() {
             </li>
             <li>
               <motion.a
-                href="https://docs.iqkv.site/"
+                href="https://docs.demo.iqkv.com/"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
               >
