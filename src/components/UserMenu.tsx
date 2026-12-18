@@ -1,6 +1,6 @@
 import { useAuthStore } from "@/lib/auth-store";
 
-const APP_URL = import.meta.env.PUBLIC_APP_URL ?? "https://app.iqkv.site";
+const APP_URL = import.meta.env.PUBLIC_APP_URL ?? "https://app.demo.iqkv.com";
 
 export function UserMenu() {
   const user = useAuthStore((s) => s.user);

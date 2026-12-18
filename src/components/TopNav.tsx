@@ -3,7 +3,7 @@ import { useAuthStore } from "@/lib/auth-store";
 import { UserMenu } from "./UserMenu";
 
 // Auth URLs come from env vars so they work across environments.
-const APP_URL = import.meta.env.PUBLIC_APP_URL ?? "https://app.iqkv.site";
+const APP_URL = import.meta.env.PUBLIC_APP_URL ?? "https://app.demo.iqkv.com";
 
 export function TopNav() {
   const isAuthenticated = useAuthStore((s) => s.isAuthenticated);

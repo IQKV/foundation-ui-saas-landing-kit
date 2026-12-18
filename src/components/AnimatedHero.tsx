@@ -8,7 +8,7 @@ import {
   Book01Icon,
 } from "@hugeicons/core-free-icons";
 
-const APP_URL = import.meta.env.PUBLIC_APP_URL ?? "https://app.iqkv.site";
+const APP_URL = import.meta.env.PUBLIC_APP_URL ?? "https://app.demo.iqkv.com";
 
 export function AnimatedHero() {
   return (

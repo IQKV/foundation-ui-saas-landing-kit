@@ -113,7 +113,7 @@ src/
 All env vars are public (no server secrets). Prefix: `PUBLIC_`.
 
 ```env
-PUBLIC_APP_URL=https://app.iqkv.site      # foundation-ui-app URL (Login / Sign Up links)
+PUBLIC_APP_URL=https://app.demo.iqkv.com      # foundation-ui-app URL (Login / Sign Up links)
 PUBLIC_API_URL=https://api.iqkv.site/api  # API gateway (auth refresh, pricing endpoint)
 PUBLIC_SITE_NAME=iQ Key Value
 PUBLIC_SITE_URL=https://www.iqkv.site
