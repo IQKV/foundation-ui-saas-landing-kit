@@ -116,7 +116,7 @@ pnpm dev
 
 | Variable           | Default (`.env.example`)    | Description                                                    |
 | ------------------ | --------------------------- | -------------------------------------------------------------- |
-| `PUBLIC_APP_URL`   | `https://app.demo.iqkv.com`     | `foundation-ui-app` base URL — Login, Sign Up, Dashboard links |
+| `PUBLIC_APP_URL`   | `https://app.demo.iqkv.com` | `foundation-ui-app` base URL — Login, Sign Up, Dashboard links |
 | `PUBLIC_API_URL`   | `https://api.iqkv.site/api` | API gateway base URL — auth refresh and the public plans fetch |
 | `PUBLIC_SITE_NAME` | `iQ Key Value`              | Site name                                                      |
 | `PUBLIC_SITE_URL`  | `https://www.iqkv.site`     | Canonical site URL                                             |

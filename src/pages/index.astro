@@ -36,7 +36,8 @@ import {
           Six Production-Ready Services
         </h2>
         <p class="text-center text-base-content/60 mb-12 text-lg">
-          100+ REST APIs, each with its own Helm chart, CI/CD pipeline, and dedicated PostgreSQL database
+          100+ REST APIs, each with its own Helm chart, CI/CD pipeline, and dedicated PostgreSQL
+          database
         </p>
         <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           <AnimatedCard
@@ -95,12 +96,14 @@ import {
                 Hybrid Tenancy & Identity Federation
               </h2>
               <p class="text-base-content/70 mb-4">
-                Deploy as <strong>multi-tenant B2B SaaS</strong> (schema-per-tenant PostgreSQL isolation)
-                or <strong>single-tenant B2C</strong> (all users in one default workspace) from the
-                same codebase. Every user gets a <strong>personal platform workspace</strong>
+                Deploy as <strong>multi-tenant B2B SaaS</strong> (schema-per-tenant PostgreSQL
+                isolation) or <strong>single-tenant B2C</strong> (all users in one default
+                workspace) from the same codebase. Every user gets a{" "}
+                <strong>personal platform workspace</strong>
                 (auto-joined as MEMBER to <code>platform</code> tenant), plus
                 <strong> OAuth2/OIDC social login</strong>, tenant-scoped enterprise SSO, and
-                <strong> passwordless magic links</strong>. Switch deployment mode via one config flag.
+                <strong> passwordless magic links</strong>. Switch deployment mode via one config
+                flag.
               </p>
               <div class="flex flex-wrap gap-2">
                 <span class="badge badge-primary badge-lg">Multi-Tenant B2B</span>
@@ -131,7 +134,8 @@ import {
           Authentication, Admin & Self-Service
         </h2>
         <p class="text-center text-base-content/60 mb-12 text-lg">
-          Complete identity management, platform operations, tenant self-service, and global observability
+          Complete identity management, platform operations, tenant self-service, and global
+          observability
         </p>
         <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           <AnimatedCard
@@ -217,7 +221,8 @@ import {
           Three Production Frontend Apps
         </h2>
         <p class="text-center text-base-content/60 mb-12 text-lg">
-          Tenant workspace, platform operator console, and this Astro landing kit — all production-ready
+          Tenant workspace, platform operator console, and this Astro landing kit — all
+          production-ready
         </p>
         <div class="grid md:grid-cols-2 gap-8">
           <div class="card bg-base-100 border border-base-300 shadow-lg hover:shadow-xl transition-shadow">
@@ -229,28 +234,43 @@ import {
                 <h3 class="text-2xl font-bold text-primary">Tenant App</h3>
               </div>
               <p class="text-base-content/70 mb-6">
-                The workspace interface for your customers. Tenant-scoped JWT sessions, 60+ UI routes, Feature-Sliced Design.
+                The workspace interface for your customers. Tenant-scoped JWT sessions, 60+ UI
+                routes, Feature-Sliced Design.
               </p>
               <ul class="space-y-3 mb-8">
                 <li class="flex items-center gap-2 text-sm">
                   <div class="w-1.5 h-1.5 rounded-full bg-primary"></div>
-                  <span>Password + passwordless magic link + OAuth2/Google/GitHub/Microsoft + tenant SSO sign-in</span>
+                  <span>
+                    Password + passwordless magic link + OAuth2/Google/GitHub/Microsoft + tenant SSO
+                    sign-in
+                  </span>
                 </li>
                 <li class="flex items-center gap-2 text-sm">
                   <div class="w-1.5 h-1.5 rounded-full bg-primary"></div>
-                  <span>Self-service signup, create-org, invite accept, email verify, forgot/reset password</span>
+                  <span>
+                    Self-service signup, create-org, invite accept, email verify, forgot/reset
+                    password
+                  </span>
                 </li>
                 <li class="flex items-center gap-2 text-sm">
                   <div class="w-1.5 h-1.5 rounded-full bg-primary"></div>
-                  <span>Team list, invites, ban/unban, role edit, ownership transfer, memberships picker</span>
+                  <span>
+                    Team list, invites, ban/unban, role edit, ownership transfer, memberships picker
+                  </span>
                 </li>
                 <li class="flex items-center gap-2 text-sm">
                   <div class="w-1.5 h-1.5 rounded-full bg-primary"></div>
-                  <span>Billing self-service — checkout, plan catalog, Stripe/Lemon Squeezy portal, refunds</span>
+                  <span>
+                    Billing self-service — checkout, plan catalog, Stripe/Lemon Squeezy portal,
+                    refunds
+                  </span>
                 </li>
                 <li class="flex items-center gap-2 text-sm">
                   <div class="w-1.5 h-1.5 rounded-full bg-primary"></div>
-                  <span>Connected accounts, SSO OIDC config, notifications/announcements, i18n (EN/BG/DE/FR) + themes</span>
+                  <span>
+                    Connected accounts, SSO OIDC config, notifications/announcements, i18n
+                    (EN/BG/DE/FR) + themes
+                  </span>
                 </li>
               </ul>
               <div class="card-actions justify-start flex-wrap">
@@ -272,28 +292,42 @@ import {
                 <h3 class="text-2xl font-bold text-secondary">Platform Admin</h3>
               </div>
               <p class="text-base-content/70 mb-6">
-                Internal operator console for platform-wide administration. PLATFORM_ADMIN authority-gated.
+                Internal operator console for platform-wide administration. PLATFORM_ADMIN
+                authority-gated.
               </p>
               <ul class="space-y-3 mb-8">
                 <li class="flex items-center gap-2 text-sm">
                   <div class="w-1.5 h-1.5 rounded-full bg-secondary"></div>
-                  <span>Dashboard with parallel count cards (users, orgs, active subscriptions)</span>
+                  <span>
+                    Dashboard with parallel count cards (users, orgs, active subscriptions)
+                  </span>
                 </li>
                 <li class="flex items-center gap-2 text-sm">
                   <div class="w-1.5 h-1.5 rounded-full bg-secondary"></div>
-                  <span>User detail 4-tab view: Overview, Organizations, Identities, ban/unlock/force-unlink</span>
+                  <span>
+                    User detail 4-tab view: Overview, Organizations, Identities,
+                    ban/unlock/force-unlink
+                  </span>
                 </li>
                 <li class="flex items-center gap-2 text-sm">
                   <div class="w-1.5 h-1.5 rounded-full bg-secondary"></div>
-                  <span>Organization 5-tab view: Overview, Members, Billing, Subscriptions, Refunds</span>
+                  <span>
+                    Organization 5-tab view: Overview, Members, Billing, Subscriptions, Refunds
+                  </span>
                 </li>
                 <li class="flex items-center gap-2 text-sm">
                   <div class="w-1.5 h-1.5 rounded-full bg-secondary"></div>
-                  <span>Announcements multi-lingual editor & publish, audit log search with filters, invites</span>
+                  <span>
+                    Announcements multi-lingual editor & publish, audit log search with filters,
+                    invites
+                  </span>
                 </li>
                 <li class="flex items-center gap-2 text-sm">
                   <div class="w-1.5 h-1.5 rounded-full bg-secondary"></div>
-                  <span>Subscription lifecycle (cancel/pause/reactivate), refunds detail, read-only plan catalog, i18n</span>
+                  <span>
+                    Subscription lifecycle (cancel/pause/reactivate), refunds detail, read-only plan
+                    catalog, i18n
+                  </span>
                 </li>
               </ul>
               <div class="card-actions justify-start flex-wrap">

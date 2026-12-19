@@ -28,73 +28,70 @@ export function AuthIsland() {
   const setLoading = useAuthStore((s) => s.setLoading);
 
   useEffect(() => {
-    void bootstrap();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+    void (async () => {
+      try {
+        const refreshToken = sessionStorage.getItem(REFRESH_TOKEN_KEY);
+        const tenantKey = sessionStorage.getItem(TENANT_KEY_KEY);
 
-  async function bootstrap() {
-    try {
-      const refreshToken = sessionStorage.getItem(REFRESH_TOKEN_KEY);
-      const tenantKey = sessionStorage.getItem(TENANT_KEY_KEY);
+        if (!refreshToken || !tenantKey) {
+          setLoading(false);
+          return;
+        }
 
-      if (!refreshToken || !tenantKey) {
+        // Call the IAM refresh endpoint (same as foundation-ui-app uses).
+        const res = await fetch(`${AUTH_URL}/v1/iam/auth/refresh`, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "X-Tenant-ID": tenantKey,
+          },
+          body: JSON.stringify({ refreshToken }),
+        });
+
+        if (!res.ok) {
+          // Refresh failed — clear stale session keys and show logged-out nav.
+          sessionStorage.removeItem(REFRESH_TOKEN_KEY);
+          sessionStorage.removeItem(TENANT_KEY_KEY);
+          setLoading(false);
+          return;
+        }
+
+        const data = (await res.json()) as {
+          accessToken: string;
+          refreshToken: string;
+          tenantKey: string;
+        };
+
+        // Persist the new refresh token so the main app also benefits.
+        sessionStorage.setItem(REFRESH_TOKEN_KEY, data.refreshToken);
+        sessionStorage.setItem(TENANT_KEY_KEY, data.tenantKey);
+
+        const payload = decodeJwt(data.accessToken);
+
+        if (!payload || !isTenantSession(payload) || !isTokenFresh(payload)) {
+          sessionStorage.removeItem(REFRESH_TOKEN_KEY);
+          sessionStorage.removeItem(TENANT_KEY_KEY);
+          setLoading(false);
+          return;
+        }
+
+        setAuth(
+          {
+            userId: payload.userId,
+            email: payload.email,
+            firstName: payload.firstName,
+            lastName: payload.lastName,
+            tenantId: payload.tenant_id,
+            authorities: payload.authorities,
+          },
+          data.accessToken,
+        );
+      } catch {
+        // Network error or JSON parse failure — treat as unauthenticated.
         setLoading(false);
-        return;
       }
-
-      // Call the IAM refresh endpoint (same as foundation-ui-app uses).
-      const res = await fetch(`${AUTH_URL}/v1/iam/auth/refresh`, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "X-Tenant-ID": tenantKey,
-        },
-        body: JSON.stringify({ refreshToken }),
-      });
-
-      if (!res.ok) {
-        // Refresh failed — clear stale session keys and show logged-out nav.
-        sessionStorage.removeItem(REFRESH_TOKEN_KEY);
-        sessionStorage.removeItem(TENANT_KEY_KEY);
-        setLoading(false);
-        return;
-      }
-
-      const data = (await res.json()) as {
-        accessToken: string;
-        refreshToken: string;
-        tenantKey: string;
-      };
-
-      // Persist the new refresh token so the main app also benefits.
-      sessionStorage.setItem(REFRESH_TOKEN_KEY, data.refreshToken);
-      sessionStorage.setItem(TENANT_KEY_KEY, data.tenantKey);
-
-      const payload = decodeJwt(data.accessToken);
-
-      if (!payload || !isTenantSession(payload) || !isTokenFresh(payload)) {
-        sessionStorage.removeItem(REFRESH_TOKEN_KEY);
-        sessionStorage.removeItem(TENANT_KEY_KEY);
-        setLoading(false);
-        return;
-      }
-
-      setAuth(
-        {
-          userId: payload.userId,
-          email: payload.email,
-          firstName: payload.firstName,
-          lastName: payload.lastName,
-          tenantId: payload.tenant_id,
-          authorities: payload.authorities,
-        },
-        data.accessToken,
-      );
-    } catch {
-      // Network error or JSON parse failure — treat as unauthenticated.
-      setLoading(false);
-    }
-  }
+    })();
+  }, [setAuth, setLoading]);
 
   // Renders nothing — pure side-effect island.
   return null;

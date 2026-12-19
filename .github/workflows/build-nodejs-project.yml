@@ -28,3 +28,5 @@ jobs:
           cache: "pnpm"
       - run: pnpm install --frozen-lockfile --ignore-scripts
       - run: pnpm run formatter:check
+      - run: pnpm run lint
+      - run: pnpm run build
