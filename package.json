@@ -56,7 +56,6 @@
     "oxlint-tsgolint": "^7.1.2000",
     "prettier-plugin-astro": "^1.1.2",
     "release-it": "^21.3.0",
-    "sort-package-json": "^4.2.0",
     "tsdown": "^0.23.11",
     "typescript-eslint": "^8.76.0"
   },
@@ -67,9 +66,6 @@
     ],
     "*.{css,json,md}": [
       "oxfmt --write"
-    ],
-    "package.json": [
-      "sort-package-json"
     ]
   },
   "config": {
