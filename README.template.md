@@ -41,7 +41,7 @@ Pages are always `.astro`; interactivity is added per React island (`client:only
 
 ## Prerequisites
 
-- Node.js `>=22.13.0`
+- Node.js `>=24`
 - pnpm `10.33.2`
 
 ## Quick Start
