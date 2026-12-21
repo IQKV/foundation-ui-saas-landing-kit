@@ -3,7 +3,7 @@ import react from "@astrojs/react";
 import tailwind from "@astrojs/tailwind";
 
 export default defineConfig({
-  site: "https://www.iqkv.site",
+  site: "https://demo.iqkv.com",
   integrations: [
     react(),
     tailwind({

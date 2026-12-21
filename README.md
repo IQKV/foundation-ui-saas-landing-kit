@@ -117,9 +117,9 @@ pnpm dev
 | Variable           | Default (`.env.example`)    | Description                                                    |
 | ------------------ | --------------------------- | -------------------------------------------------------------- |
 | `PUBLIC_APP_URL`   | `https://app.demo.iqkv.com` | `foundation-ui-app` base URL — Login, Sign Up, Dashboard links |
-| `PUBLIC_API_URL`   | `https://api.iqkv.site/api` | API gateway base URL — auth refresh and the public plans fetch |
+| `PUBLIC_API_URL`   | `https://api.demo.iqkv.com/api` | API gateway base URL — auth refresh and the public plans fetch |
 | `PUBLIC_SITE_NAME` | `iQ Key Value`              | Site name                                                      |
-| `PUBLIC_SITE_URL`  | `https://www.iqkv.site`     | Canonical site URL                                             |
+| `PUBLIC_SITE_URL`  | `https://demo.iqkv.com`     | Canonical site URL                                             |
 
 Components read these with `import.meta.env.PUBLIC_*` and a hardcoded fallback. All `PUBLIC_*` values are inlined into the static output — never put secrets in them.
 
