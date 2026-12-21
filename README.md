@@ -23,7 +23,7 @@ Authentication is shared with `foundation-ui-app` and read-only here. `AuthIslan
 | **Pricing**       | Plan cards from the public plans endpoint (build-time fetch, hardcoded fallback), monthly/annual toggle, quota display, priority-support detection |
 | **About**         | Mission, architecture and stack summary, platform links                                                                                            |
 | **Legal**         | Terms of service, privacy policy, cookie policy, acceptable use policy                                                                             |
-| **Top nav**       | Sticky and animated; auth-aware right side; DEMO badge; mobile dropdown; links to user documentation and `iqkv.dev`                                |
+| **Top nav**       | Sticky and animated; auth-aware right side; DEMO badge; mobile dropdown; links to user documentation and `platform.iqkv.dev`                                |
 | **Auth**          | Silent sign-in from the shared session, user menu with initials, Dashboard / My Account links, sign-out that clears the shared keys                |
 | **Cookie banner** | Shown on first visit; acceptance persisted in `localStorage` under `cookie_consent`                                                                |
 | **Theming**       | DaisyUI `light` theme is the active one (`data-theme` on `<html>` and `<body>`); `light` and `dark` palettes are defined in `tailwind.config.mjs`  |
