@@ -94,7 +94,7 @@ export function TopNav() {
             </li>
             <li>
               <motion.a
-                href="https://iqkv.dev/"
+                href="https://platform.iqkv.com/"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
               >
