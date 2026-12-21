@@ -1,3 +1,9 @@
+> ## What is this template all about?
+>
+> A production-ready starter kit that comes with the routine checks already in place — CI build, commit-message and pull-request title validation, and automated dependency updates. It lets you start from working functionality rather than wiring the basics from scratch.
+
+---
+
 # Foundation UI SaaS Landing Kit
 
 Marketing and landing site for the iQ Key Value platform. Astro renders every page at build time; React islands handle the auth-aware top navigation, animated sections, and the pricing selector.
