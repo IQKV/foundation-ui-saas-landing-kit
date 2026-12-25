@@ -100,7 +100,7 @@ Pages are always `.astro`; React is used only where interactivity requires it, a
 
 ## Prerequisites
 
-- Node.js 22.13.0+
+- Node.js 24+
 - pnpm 10.33.2 (`packageManager` in `package.json`)
 
 ## Quick start
